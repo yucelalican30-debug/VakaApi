@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Vaka.Api/Vaka.Api.csproj" />
+  <Project Path="Vaka.Application/Vaka.Application.csproj" />
+  <Project Path="Vaka.Domain/Vaka.Domain.csproj" />
+  <Project Path="Vaka.Infrastructure/Vaka.Infrastructure.csproj" />
+</Solution>
